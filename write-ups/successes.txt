@@ -1,0 +1,22 @@
+successes
+
+I used Claude to assist me with this assignment. The instructions were initially a
+bit confusing, but I found that the AI was quite good at helping me understand the
+task of the assignment. Once I understood what needed to be done, I began touching
+the codebase.
+
+At this step, I noticed that Claude was especially good at keeping track of the
+directory structure, and would also help me visualize it. Since I am not familiar
+with this codebase, the classes and imports were quite hard to follow, but Claude
+was good at breaking this down. I think it also did a good job creating the
+@BitPattern Annotation
+
+Moving to testing, at first, I had a lot of difficulty running test file. I wasn't
+sure how exactly to run just the tests that are relevant to us, and my commands to
+run the test would fail. This was a huge issue because without running the tests
+provided, I would have no idea if my changes were correct. However, Claude was also
+really good at helping me debug step by step how to run these tests, and I eventually
+succeeded.
+
+After running the tests, it also pinpointed most of the errors and what should be
+changed to address the errors.

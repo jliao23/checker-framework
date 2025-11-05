@@ -1,0 +1,17 @@
+failures
+
+Initially, when I ran the provided test file, I was getting some errors
+and did not have the desired behavior. However, rather than suggesting
+fixes for the code, it suggested that I change the test file to match our
+output. I think it didn't realize that I shouldn't be touching the test
+file and was convinced that the code was fine. However, after I explained
+this, it understood and didn't try to do this again.
+
+Another failure was that after entering a large amount of prompts, the
+responses got slower and slower, and it felt like the app would freeze
+sometimes. It felt like the quality of the responses might have been
+affected, but I'm not exactly sure if it's just in my head.
+
+Also, I tried debugging for a long time, but I was still unable to utilize
+the AI to help me debug the case longBitsToDouble. I think this is the
+only case where I wasn't able to achieve the desired behavior
